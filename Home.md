@@ -23,6 +23,7 @@ The lab assignment provided several tasks using different tools. Below is the li
 Identify the work done by the team members and also include graphical chart of contribution
 
 ### User Access Page:
+The web application developed shall be accessed using "http://alketo.info/CS5551/index".
 Add screen shots here of inital application access page
 
 ### User Input:

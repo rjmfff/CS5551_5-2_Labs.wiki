@@ -35,6 +35,27 @@ The team worked collectively on coding and documentation aspects of the work. Me
 * Updating issues with estimates, and other comments as required
 * Class diagram creation using Creately
 
+[Web Application Execution Video](https://www.youtube.com/watch?v=A8YR0B2Px_E)
+
+Source Code:
+The web application has been developed using Angular JS and HTML has been used for front-end developed. The java script code has been captured as presented.
+
+ANGULAR JS CODE
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Angular%20JS.png)
+
+APP JS CODE
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/App%20JS.png)
+
+HELLO.ALL.MIN JS CODE
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Hello.All.Min%20JS.png)
+
+LOGIN JS CODE
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Login%20JS.png)
+
 ### Work Progress Tracking:
 
 _**Development Work:**_
@@ -103,15 +124,35 @@ Add screen shots here of inital application access page
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Register%20User.png)
 
+> _**HOME PAGE ON SUCCESSFUL LOGIN**_
 
-### User Input:
-Add screen shots of the user input fed into the application
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Home%20Page.png)
 
-### User Output:
-Add screen shots of the output displayed to the user
+> _**ABOUT PAGE**_
 
-### Functioning Protocol:
-Add video link of working application here - youtube link
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/About%20Page.png)
+
+> _**CONTACT PAGE**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Contact%20Page.png)
+
+> _**GITHUB LINKED TO TEAM MEMBERS**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Rachel%20GitHub.png)
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Poonam%20GitHub.png)
+
+> _**TWITTER LINKED TO TEAM MEMBERS**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Rachel%20Twitter.png)
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Poonam%20Twitter.png)
+
+> _**FACEBOOK LINKED TO TEAM MEMBERS**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Rachel%20Facebook.png)
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Poonam%20Facebook.png)
 
 ### School Library System
 A class diagram representing the school library system was created. Creately tool was used to accomplish this task. This diagram shall provide the details relating to the classes involved, the specific attributes and operations associated with each of them and the connections among themselves.

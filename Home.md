@@ -37,22 +37,22 @@ The team worked collectively on coding and documentation aspects of the work. Me
 
 [Web Application Execution Video](https://www.youtube.com/watch?v=A8YR0B2Px_E)
 
-Source Code:
+### Source Code:
 The web application has been developed using Angular JS and HTML has been used for front-end developed. The java script code has been captured as presented.
 
-ANGULAR JS CODE
+> _**ANGULAR JS CODE**_
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Angular%20JS.png)
 
-APP JS CODE
+> _**APP JS CODE**_
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/App%20JS.png)
 
-HELLO.ALL.MIN JS CODE
+> _**HELLO.ALL.MIN JS CODE**_
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Hello.All.Min%20JS.png)
 
-LOGIN JS CODE
+> _**LOGIN JS CODE**_
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Login%20JS.png)
 

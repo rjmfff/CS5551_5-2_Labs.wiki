@@ -35,7 +35,7 @@ The team worked collectively on coding and documentation aspects of the work. Me
 * Updating issues with estimates, and other comments as required
 * Class diagram creation using Creately
 
-[Web Application Execution Video](https://www.youtube.com/watch?v=A8YR0B2Px_E)
+_**[Web Application Execution Video](https://www.youtube.com/watch?v=A8YR0B2Px_E)**_
 
 ### Source Code:
 The web application has been developed using Angular JS and HTML has been used for front-end developed. The java script code has been captured as presented.
@@ -59,6 +59,7 @@ The web application has been developed using Angular JS and HTML has been used f
 ### Work Progress Tracking:
 
 _**Development Work:**_
+
 The different aspects of the development work has been tracked using the graphs as presented.
 
 > _**CODE FREQUENCY**_
@@ -86,6 +87,7 @@ The different aspects of the development work has been tracked using the graphs 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Traffic%20Graph%203.png)
 
 _**Documentation**_
+
 The documentation and work management related tasks have related in generation of several reports as presented.
 
 > _**ZENHUB ISSUES**_
@@ -138,19 +140,31 @@ Add screen shots here of inital application access page
 
 > _**GITHUB LINKED TO TEAM MEMBERS**_
 
+_**Rachel**_
+
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Rachel%20GitHub.png)
+
+_**Poonam**_
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Poonam%20GitHub.png)
 
 > _**TWITTER LINKED TO TEAM MEMBERS**_
 
+_**Rachel**_
+
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Rachel%20Twitter.png)
+
+_**Poonam**_
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Poonam%20Twitter.png)
 
 > _**FACEBOOK LINKED TO TEAM MEMBERS**_
 
+_**Rachel**_
+
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Rachel%20Facebook.png)
+
+_**Poonam **_
 
 ![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Poonam%20Facebook.png)
 

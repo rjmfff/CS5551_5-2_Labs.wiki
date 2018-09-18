@@ -20,11 +20,89 @@ The lab assignment provided several tasks using different tools. Below is the li
 * Create a class diagram for the school library system using Creately tool
 
 ### Member Contribution:
-Identify the work done by the team members and also include graphical chart of contribution
+The team worked collectively on coding and documentation aspects of the work. Members of the team contributed to several aspects of these tasks and provided their inputs at different degree and stages of the task as follows.
+* GitHub repository creation and update as and when needed
+* Initial code setup
+* Application structure creation
+* Application functional development (API call for login and registration authorization)
+* Application user interface update
+* Application content update
+* Code quality check
+* Tasks identification, break down into smaller issues in ZenHub
+* Milestone set ups and linking them to individual issues
+* Release reporting of the complete lab assignment as one project
+* Documentation using the Wiki page on GitHub
+* Updating issues with estimates, and other comments as required
+* Class diagram creation using Creately
+
+### Work Progress Tracking:
+
+_**Development Work:**_
+The different aspects of the development work has been tracked using the graphs as presented.
+
+> _**CODE FREQUENCY**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Code%20Frequency.png)
+
+> _**CONTRIBUTOR**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Contributor%20Graph.png)
+
+> _**PULSE**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Pulse%20Graph.png)
+
+> _**TRAFFIC 1**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Traffic%20Graph%201.png)
+
+> _**TRAFFIC 2**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Traffic%20Graph%202.png)
+
+> _**TRAFFIC 3**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Traffic%20Graph%203.png)
+
+_**Documentation**_
+The documentation and work management related tasks have related in generation of several reports as presented.
+
+> _**ZENHUB ISSUES**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/ZenHub%20Issues.png)
+
+> _**RELEASE REPORT 1**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Release%20Report%201.png)
+
+> _**RELEASE REPORT 2**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Release%20Report%202.png)
+
+> _**BURNDOWN CHART ITERATION 1**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Burndown%20Iteration%201.png)
+
+> _**BURNDOWN CHART ITERATION 2**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Burndown%20Iteration%202.png)
+
+> _**BURNDOWN CHART ITERATION 3**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Burndown%20Iteration%203.png)
 
 ### User Access Page:
 The web application developed shall be accessed using "http://alketo.info/CS5551/index".
 Add screen shots here of inital application access page
+
+> _**WEB APP ACCESS PAGE**_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Web%20App%20Access%20Page.png)
+
+> _**REGISTER **_
+
+![](https://github.com/rjmfff/CS5551_5-2_Labs/blob/master/Lab1-2018-09-17/Documentation/Register%20User.png)
+
 
 ### User Input:
 Add screen shots of the user input fed into the application
